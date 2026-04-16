@@ -1,0 +1,8 @@
+# No external dependencies required
+# Uses Python standard library only:
+# - hashlib, hmac (cryptography)
+# - json, csv (data handling)
+# - random, time, datetime (utilities)
+# - dataclasses, enum (data structures)
+
+# Python 3.7+ required
